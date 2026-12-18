@@ -1,5 +1,5 @@
 # My BRSP Project
-**Ita M**
+**Ita M** \
 Ingin meningkatkan skill analisis bioinformatik dan genomics.
 
 **Bioinformatics Research Starter Program · OmicsLite**
