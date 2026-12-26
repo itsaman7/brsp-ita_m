@@ -2,6 +2,9 @@
 **Ita M** \
 Ingin meningkatkan skill analisis bioinformatik dan genomics.
 
+# History Galaxy 
+https://usegalaxy.eu/u/itsaman7/h/brsp-week-2-e-coli-k-12-annotation
+
 **Bioinformatics Research Starter Program · OmicsLite**
 
 Template Repositori ini adalah ruang kerja kita selama BRSP. Semua analisis dijalankan di **GitHub Codespaces**: komputer Linux di cloud yang terbuka langsung di browser, dengan semua tools bioinformatika sudah terpasang. Jadi kita tidak perlu meng-install apa pun di komputer kita sendiri.
