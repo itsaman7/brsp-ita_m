@@ -62,3 +62,6 @@ GitHub memberi akun pribadi jatah jam Codespaces gratis setiap bulan. Jatah ini 
 | Codespace tidak mau jalan, atau free hour habis | Hapus codespace lama di [github.com/codespaces](https://github.com/codespaces), lalu hubungi TA |
 
 Untuk masalah lain, tulis di grup WhatsApp kelompok dengan menyertakan: langkah yang sedang dikerjakan, pesan error lengkap (salin-tempel), dan apa saja yang sudah kamu coba.
+
+## History Galaxy 
+https://usegalaxy.eu/u/itsaman7/h/brsp-week-2-e-coli-k-12-annotation
